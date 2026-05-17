@@ -36,10 +36,10 @@
 ### 🌐 Connect With Me & Portfolio
 
 <p align="left">
-  <a href="SparkCoderZ.site" target="_blank">
+  <a href="https://sparkcoderz.site/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-f5c842?style=for-the-badge&logo=Web&logoColor=111115" alt="Portfolio"/>
   </a>
-  <a href="mixvibe.site" target="_blank">
+  <a href="https://www.mixvibe.site/" target="_blank">
     <img src="https://img.shields.io/badge/Read_My_Blog-f5c842?style=for-the-badge&logo=Hashnode&logoColor=111115" alt="Blog"/>
   </a>
   <a href="mailto:untoldcoderz@gmail.com" target="_blank">
